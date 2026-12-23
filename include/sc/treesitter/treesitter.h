@@ -113,7 +113,7 @@ namespace sc::treesitter {
     // fails on bad code: the tree then holds ERROR nodes (root().has_error()).
     class tree {
     public:
-        tree(language lang, std::string source);
+        tree(sc::treesitter::language lang, std::string source);
         ~tree();
         tree(const tree &) = delete;
         tree &operator=(const tree &) = delete;
